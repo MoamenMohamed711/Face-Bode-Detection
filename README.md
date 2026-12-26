@@ -21,20 +21,12 @@ Detects **human faces** and **full bodies** in a video, frame by frame, using th
 ├── main.py              # Detection script
 ├── requirements.txt
 ├── notebooks/
-│   └── Object_detection_video.ipynb   # Step-by-step walkthrough
+│   └── face_and_body_detection.ipynb   # Step-by-step walkthrough
 ├── data/
 │   ├── peoplenyc.mp4    # Default input video
-│   └── SampleVid.mp4    # Second sample video
+│   └── data.mp4         # Second sample video
 └── assets/              # Output screenshots
 ```
-
-## Installation
-
-```bash
-pip install -r requirements.txt
-```
-
-The cascade XML files are included in the OpenCV package.
 
 ## Usage
 
