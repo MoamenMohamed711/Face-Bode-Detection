@@ -42,7 +42,7 @@ The notebook explains the approach step by step, first on grayscale frames and t
 
 ```bash
 pip install notebook
-jupyter notebook notebooks/Object_detection_video.ipynb
+jupyter notebook notebooks/face_and_body_detection.ipynb
 ```
 
 ## Detection Settings
