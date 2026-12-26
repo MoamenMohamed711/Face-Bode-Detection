@@ -6,7 +6,7 @@ A small computer vision project that reads a video file and detects **cat faces*
 
 - Processes a video file one frame at a time
 - Detects frontal cat faces and full human bodies
-- Draws a labeled green bounding box around each detection
+- Draws a labeled bounding box around each detection: red for cat faces, green for full bodies
 - Shows the results live in a window
 - Stops when the video ends or when you press `q`
 
@@ -19,10 +19,10 @@ A small computer vision project that reads a video file and detects **cat faces*
 5. Draw a rectangle and a label for every detection.
 6. Display the annotated frame.
 
-| Cascade file | Detects | Label on screen |
-|---|---|---|
-| `haarcascade_frontalcatface.xml` | Frontal cat faces | `FACE` |
-| `haarcascade_fullbody.xml` | Human full bodies | `full body` |
+| Cascade file | Detects | Box color | Label (green text) |
+|---|---|---|---|
+| `haarcascade_frontalcatface.xml` | Frontal cat faces | Red | `FACE` |
+| `haarcascade_fullbody.xml` | Human full bodies | Green | `full body` |
 
 ## Requirements
 
@@ -79,6 +79,6 @@ Both classifiers are called as `detectMultiScale(frame, 1.1, 5)`:
 
 - Convert each frame to grayscale before detection
 - Resize frames to increase speed
-- Use a different color for each detection type
+- Match each label's text color to its box color
 - Save the annotated video to a file
 - Use a deep learning detector for better accuracy
